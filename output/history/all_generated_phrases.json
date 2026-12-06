@@ -22387,7 +22387,399 @@
       "transliteration": "Ska jag GÅ VÄNSTER eller HÖGER HÄR?",
       "category": "Asking for Directions",
       "generated_at": "2026-12-05T00:10:28.391498"
+    },
+    {
+      "english": "How’s the weather in Stockholm?",
+      "swedish": "Hur är vädret i Stockholm just nu?",
+      "transliteration": "HUR är VÄdret i STOKholm just NU",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "I’m sweating, it’s so warm.",
+      "swedish": "Jag svettas, det är så varmt.",
+      "transliteration": "JAG svetTSAS, det är så VART",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Is it sunny where you are?",
+      "swedish": "Är det soligt där du är?",
+      "transliteration": "ÄR det SOligt DAR du är",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "The air feels fresh today.",
+      "swedish": "Det känns som frisk luft i dag.",
+      "transliteration": "det KÄNns som FRISK luFT i dag",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "We’ve got mist in the morning.",
+      "swedish": "Vi har dimma på morgonen.",
+      "transliteration": "VI har DIMma på MORgonEN",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Does it look like a shower?",
+      "swedish": "Ser det ut som att det blir skur?",
+      "transliteration": "SER det UT som att det BLIR SKUR",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "My street is flooded already.",
+      "swedish": "Min gata står redan under vatten.",
+      "transliteration": "MIN gaTA står RÄdan under VATTEN",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Follow small weird hunches today",
+      "swedish": "Följ små märkliga infall, idag",
+      "transliteration": "FÖLJ små MÄRKLIGA INfall, IDAG",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Collect scraps, then build something",
+      "swedish": "Samla skrotbitar, och bygg något",
+      "transliteration": "SAMLA SKROTbitar, och BYGG något",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Swap one detail, feel the shift",
+      "swedish": "Byt en detalj, känn skiftet",
+      "transliteration": "BYT en deTAJL, känn SKIFtet",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Steal a rhythm, not the words",
+      "swedish": "Stjäl en rytm, inte orden",
+      "transliteration": "STJÄL en RYTM, INTE ORDEN",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Let constraints spark smarter choices",
+      "swedish": "Låt begränsningar tända smartare val",
+      "transliteration": "LÅT beGRÄNSningar TÄNDA smartare VAL",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Make a bad version on purpose",
+      "swedish": "Gör en dålig version med flit",
+      "transliteration": "GÖR en DÅLIG verSIon med FLIT",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Try a new ending, right now",
+      "swedish": "Testa ett nytt slut, direkt",
+      "transliteration": "TES TA ett NYTT SLUT, DIReKT",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "We gather for a Swedish crayfish party",
+      "swedish": "Vi samlas på kräftskivan med krispig västerbottenpaj",
+      "transliteration": "vi SAM-las på KRÄFT-ski-van med KRIS-pig VÄS-ter-bot-tens-paj",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "We dress up for Halloween, Swedish style",
+      "swedish": "Vi klär ut oss på halloween, så som folk gör här",
+      "transliteration": "vi KLÄR ut oss på HÖL-lo-ween, så SOM folk gör hÄR",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "On Valborg, we light candles outdoors",
+      "swedish": "På valborg tänder vi ljus ute, och pratar länge",
+      "transliteration": "på val-BORG TÄN-der vi LJUS u-te, och PRA-tar LÄN-ge",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "We make a Christmas calendar together",
+      "swedish": "Vi sätter upp en adventskalender, och öppnar första luckan",
+      "transliteration": "vi SÄT-ter upp en AD-vent-kal-en-der, och ÖPP-nar FÖR-sta LUCK-an",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "We sing Christmas carols down the street",
+      "swedish": "Vi sjunger julsånger när vi går runt på kvällarna",
+      "transliteration": "vi SJU-nger JUU-le-sång-er när vi GÅR runt på KVÄLL-ar-na",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "On Epiphany, we try saffron buns",
+      "swedish": "På trettondagen bakar vi och smakar på saffransbullar",
+      "transliteration": "på TRET-ton-dan-EN bakar vi och SMA-kar på SAF-frans-BU-lar",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "We meet for a summer picnic at noon",
+      "swedish": "Vi tar med oss kaffe och mackor, och har picknick mitt på dagen",
+      "transliteration": "vi TAR med oss KAF-fe och MAck-or, och HAR pick-nick MITT på DA-gen",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Hope, even when plans change.",
+      "swedish": "Hopp, även när planerna ändras.",
+      "transliteration": "Hopp, även nÄr planerna Ändras",
+      "category": "Hope",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "I borrow hope from my tomorrow.",
+      "swedish": "Jag lånar hopp från min morgondag.",
+      "transliteration": "JAG lånar hopp från min morgonDAG",
+      "category": "Hope",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Let hope hold the steering wheel.",
+      "swedish": "Låt hopp hålla i ratten.",
+      "transliteration": "Låt hopp HÅlla i RATten",
+      "category": "Hope",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Hope makes the next step feel possible.",
+      "swedish": "Hopp gör nästa steg möjligt.",
+      "transliteration": "Hopp gör nÄsta steg MÖjligt",
+      "category": "Hope",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "I choose hope, then I act.",
+      "swedish": "Jag väljer hopp, och så agerar jag.",
+      "transliteration": "JAG vÄljer hopp, och så AGerar JAG",
+      "category": "Hope",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Hope is a text I send first.",
+      "swedish": "Hopp är ett meddelande jag skickar först.",
+      "transliteration": "Hopp Är ett meddelande JAG SKICKar FÖrst",
+      "category": "Hope",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Hope grows when I keep it simple.",
+      "swedish": "Hopp växer när jag håller det enkelt.",
+      "transliteration": "Hopp vÄxer nÄr JAG håller det ENkelt",
+      "category": "Hope",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "I swallowed something poisonous, I m worried",
+      "swedish": "Jag har svalt något giftigt, jag är orolig",
+      "transliteration": "ja HAR SVALT nåt GIFTIGT, ja är oroLIG",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Call 112, I cannot speak clearly",
+      "swedish": "Ring 112, jag kan inte prata klart",
+      "transliteration": "ring TVÅ-ETTAN, ja kan inte PRATA klart",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "My back pain is sudden and severe",
+      "swedish": "Jag har plötslig och svår ryggsmärta",
+      "transliteration": "ja HAR PLötslig och SVÅR YGG-smärta",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Help, someone is having a seizure",
+      "swedish": "Hjälp, någon får kramper",
+      "transliteration": "HJÄLP, nån FAR KRAMPer",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "I think I m having trouble breathing",
+      "swedish": "Jag tror att jag har svårt att andas",
+      "transliteration": "ja TROR att ja har SJUÅRT att ANdas",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "My skin is turning blue, help",
+      "swedish": "Min hud blir blå, hjälp",
+      "transliteration": "min HUd BLIR BLÅ, hjälp",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "I got burned, it hurts a lot",
+      "swedish": "Jag har bränt mig, det gör mycket ont",
+      "transliteration": "ja HAR BRÄNT mig, det gör MYCKet ONT",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "What’s the unit price here?",
+      "swedish": "Vad kostar det per enhet?",
+      "transliteration": "Vad KOSTAR det per ENHET?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Can I get a price list?",
+      "swedish": "Kan jag få en prislista?",
+      "transliteration": "Kan jag FÅ en PRISlista?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "How much is the bundle offer?",
+      "swedish": "Vad kostar paketet?",
+      "transliteration": "Vad KOSTAR PAKEtet?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Is there a service fee included?",
+      "swedish": "Ingår serviceavgiften i priset?",
+      "transliteration": "INGÅR serviceAVGIFTen i PRIset?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Does this price change at checkout?",
+      "swedish": "Blir det annorlunda i kassan?",
+      "transliteration": "Blir det ANNORLUNDA i KASsan?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Are there any extra promos today?",
+      "swedish": "Finns det fler kampanjer idag?",
+      "transliteration": "FINNS det fler KAMPanjer I DAG?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Can I scan this item myself?",
+      "swedish": "Kan jag scanna varan själv?",
+      "transliteration": "Kan jag SCanNA vaRan SJÄLV?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Mind your pace, keep it kind.",
+      "swedish": "Håll tempot mjukt, men stadig riktning.",
+      "transliteration": "HÅLL TEMPOT MJUKT, MEN STADIG RIKTNING.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Balance work and rest today, please.",
+      "swedish": "Balansera jobb och vila idag, snälla.",
+      "transliteration": "BA-LAN-SE-ra JO-BB och VI-la i-DAG, SNÄL-LA.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "One deep breath, then decide calmly.",
+      "swedish": "En djup andning, sen bestämmer du lugnt.",
+      "transliteration": "EN DJUP AN-DNING, SEN BE-STÄM-MER DU LUGNT.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Steady posture, steady thoughts for me.",
+      "swedish": "Rak rygg, så känns tankarna också stadigare.",
+      "transliteration": "RAK RYGG, SÅ KÄNNS TAN-KAR-na OCK-SÅ STAD-I-GA-RE.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Let your morning be gentle and balanced.",
+      "swedish": "Gör morgonen mjuk och balanserad, tack.",
+      "transliteration": "GÖR MOR-gonen MJUK och BA-LAN-SE-rad, TACK.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Don’t rush, but don’t freeze either.",
+      "swedish": "Varken stressa eller fastna, hitta balansen.",
+      "transliteration": "VARKEN STRESS-a el-ler FAST-na, HIT-ta BA-LAN-sen.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Keep your energy, share without overdoing.",
+      "swedish": "Spara din energi och säg ja utan att ta över.",
+      "transliteration": "SPA-ra DIN ENER-GI och SÄG JA Utan att TA Ö-VER.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Thanks for the thoughtful check-in",
+      "swedish": "Tack för det omtänksamma hör av dig,",
+      "transliteration": "Tack FÖR det OMtänksamma HÖR av dig,",
+      "category": "Gratitude",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "I’m grateful for your steady presence",
+      "swedish": "Jag är tacksam för att du finns där, stadigt.",
+      "transliteration": "JAG är TACKsam FÖR att du FINNs där, STADigt.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Thank you for making time for me",
+      "swedish": "Tack för att du tar dig tid för mig,",
+      "transliteration": "Tack FÖR att du TAR dig tid FÖR mig,",
+      "category": "Gratitude",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "I appreciate how you handled that",
+      "swedish": "Jag uppskattar hur du tog dig igenom det,",
+      "transliteration": "JAG uppSKATtar HUR du tog dig igenom det,",
+      "category": "Gratitude",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "Thanks for your kind, practical help",
+      "swedish": "Tack för din snälla och praktiska hjälp,",
+      "transliteration": "Tack FÖR din SNÄLla och PRAKtis ka HJÄLP,",
+      "category": "Gratitude",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "I’m thankful for your honesty today",
+      "swedish": "Jag är tacksam för din ärlighet i dag,",
+      "transliteration": "JAG är TACKsam FÖR din ERLIGhet i DAG,",
+      "category": "Gratitude",
+      "generated_at": "2026-12-05T23:28:53.815974"
+    },
+    {
+      "english": "You turned my worry into calm",
+      "swedish": "Du gjorde att min oro blev lugn,",
+      "transliteration": "DU gjorde att min ORO blev lugn,",
+      "category": "Gratitude",
+      "generated_at": "2026-12-05T23:28:53.815974"
     }
   ],
-  "last_updated": "2026-12-05T00:10:28.391498"
+  "last_updated": "2026-12-05T23:28:53.815974"
 }
