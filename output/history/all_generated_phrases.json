@@ -23563,7 +23563,399 @@
       "transliteration": "Jag HÅller LÖften till min KROPp.",
       "category": "Positive Life",
       "generated_at": "2026-12-08T05:49:58.587649"
+    },
+    {
+      "english": "Can I get a room with blackout curtains?",
+      "swedish": "Kan jag få ett rum med mörkläggningsgardiner?",
+      "transliteration": "Kan jag få ett rum med MÖRKLÄGGNINGSgardiner?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Do you offer gluten-free breakfast options?",
+      "swedish": "Har ni frukostalternativ utan gluten?",
+      "transliteration": "Har ni FRUKOSTalternativ utan GLUTEN?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "What time does breakfast end?",
+      "swedish": "När slutar frukosten?",
+      "transliteration": "NÄR SLUTAR frukosten?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Do you have late-night snacks available?",
+      "swedish": "Finns det kvällssnacks sent på kvällen?",
+      "transliteration": "FINS det KVÄLLSSNACKS sent på K VÄLLEN?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Could I pay by card or cash?",
+      "swedish": "Kan jag betala med kort eller kontant?",
+      "transliteration": "Kan jag BETALA med KORT eller KONTANT?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Is there a quiet desk in my room?",
+      "swedish": "Finns det ett tyst skrivbord på rummet?",
+      "transliteration": "FINS det ett TYST skrivbord på rummet?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Can I borrow an iron and board?",
+      "swedish": "Kan jag låna ett strykjärn och strykbräda?",
+      "transliteration": "Kan jag LÅNA ett STRYKjärn och STRYKBRÄDA?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Your belief lights my next step",
+      "swedish": "Ditt förtroende tänder min nästa steg",
+      "transliteration": "Ditt FÖRTROENDE tänder min NÄSTA steg",
+      "category": "Inspiration",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I feel brave enough to start",
+      "swedish": "Jag känner mig modig nog att börja",
+      "transliteration": "JAG KÄNNER mig MODIG nog att BÖRJA",
+      "category": "Inspiration",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Slow breaths, then I write again",
+      "swedish": "Lugna andetag, sen skriver jag igen",
+      "transliteration": "LUGNA ANDETAG, sen SKRIVER jag IGEN",
+      "category": "Inspiration",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Small progress still counts, for real",
+      "swedish": "Små framsteg räknas, på riktigt",
+      "transliteration": "SMÅ FRAMSTEG räknas, på RIKTIGT",
+      "category": "Inspiration",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I learn by trying, not waiting",
+      "swedish": "Jag lär mig genom att försöka, inte vänta",
+      "transliteration": "JAG lär mig GENOM att FÖRSÖKA, inte VÄNTA",
+      "category": "Inspiration",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Today I trust the process, again",
+      "swedish": "Idag litar jag på processen, igen",
+      "transliteration": "IDAG li TAR jag på PROCESsen, IGEN",
+      "category": "Inspiration",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Your patience teaches me how to persist",
+      "swedish": "Din tålamod lär mig att hålla ut",
+      "transliteration": "DIN TÅLAMOD lär mig att HÅLLA ut",
+      "category": "Inspiration",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I forgive, and I breathe out.",
+      "swedish": "Jag förlåter, och jag andas ut.",
+      "transliteration": "jaG FÖRLÅTER, och jaG ANDAS UT",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I let it go, not pretend.",
+      "swedish": "Jag släpper det, men låtsas inte.",
+      "transliteration": "jaG SLÄP-per DET, men LÅT-sas INTE",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I forgive, while keeping my eyes open.",
+      "swedish": "Jag förlåter, samtidigt som jag håller ögonen öppna.",
+      "transliteration": "jaG FÖRLÅTER, saM-TI-DIGt som jaG HÅL-ler Ö-go-nen ÖP-NA",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I choose peace over this grudge.",
+      "swedish": "Jag väljer frid framför detta agg.",
+      "transliteration": "jaG VÄL-jer FRID FRÅN- VA-re detta agg",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I release my anger, gently today.",
+      "swedish": "Jag släpper min ilska, försiktigt idag.",
+      "transliteration": "jaG SLÄP-per min IL-ska, FÖR-sik-tigt iDAG",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I can forgive without explaining it.",
+      "swedish": "Jag kan förlåta utan att förklara.",
+      "transliteration": "jaG kan FÖR-LÅ-TA UTAN att FÖR-KLAR-a",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I forgive, then I reset the talk.",
+      "swedish": "Jag förlåter, och sen startar vi om samtalet.",
+      "transliteration": "jaG FÖRLÅTER, och SEN STAR-tar vi OM saM-ta-let",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Are we doing a toast first?",
+      "swedish": "Ska vi ta en skål först?",
+      "transliteration": "Ska vi ta EN skål FÖRST?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I love this party vibe, honestly.",
+      "swedish": "Jag älskar den här partystämningen, ärligt talat.",
+      "transliteration": "Jag ÄLSKAR den HÄR partiSTÄMningen, ÄRLIGT taLAT.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Want help hanging the streamers?",
+      "swedish": "Vill du ha hjälp att hänga girlangerna?",
+      "transliteration": "VILL du ha HJÄLP att HÄNGA GIRLANgerna?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Who picked the amazing playlist?",
+      "swedish": "Vem valde den där fantastiska spellistan?",
+      "transliteration": "VEM VAlde den DAR fantASTiska SPELLISTan?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Let’s make a quick entrance together.",
+      "swedish": "Låt oss göra en snabb entré tillsammans.",
+      "transliteration": "LÅT oss GÖRA en SNABB ENTRÉ toSAMMANS.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Can I get you a drink?",
+      "swedish": "Kan jag fixa en drink till dig?",
+      "transliteration": "KAN jag FIXA en DRINK till DIG?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Cheers, I’m so glad you’re here.",
+      "swedish": "Skål, jag är så glad att du är här.",
+      "transliteration": "SKÅL, jag ÄR så GLAD att du ÄR HÄR.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I think I need antibiotics, please.",
+      "swedish": "Jag tror att jag behöver antibiotika, snälla.",
+      "transliteration": "JAG tror att JAG behöver ANTIbiotika, SNÄLla.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Do I need a referral to a specialist?",
+      "swedish": "Måste jag ha en remiss för att se en specialist?",
+      "transliteration": "MÅSTE jag ha en REMISS för att SE en SPEcialist?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Can you check my dosage instructions?",
+      "swedish": "Kan ni dubbelkolla doseringen på min lapp?",
+      "transliteration": "KAN ni DUBbelkolla DOSEringen på MIN lapp?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "My prescription says something I can't read.",
+      "swedish": "Receptet står något jag inte kan läsa.",
+      "transliteration": "RE-ceptet STÅR något JAG inte kan LÄSA.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Is there a generic version of this?",
+      "swedish": "Finns det en generisk version av det här?",
+      "transliteration": "FINNS det en GENerisk verSION av det HÄR?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "What side effects are most common?",
+      "swedish": "Vilka biverkningar är vanligast?",
+      "transliteration": "VILka BIVerkninGar är VANligast?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Can I get the medicine in smaller pills?",
+      "swedish": "Kan jag få läkemedlet i mindre tabletter?",
+      "transliteration": "KAN jag FÅ läkeMEDlet i MINdre taBLETter?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I make progress, then rest on purpose.",
+      "swedish": "Jag gör framsteg, sen vilar jag med mening.",
+      "transliteration": "JAG gör FRAMsteg, sen VIlar jag MED MENing.",
+      "category": "Success",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I clean one small thing, win.",
+      "swedish": "Jag städar en liten sak, och vinner.",
+      "transliteration": "JAG STÄDar en LITen SA K, och VInner.",
+      "category": "Success",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I ask for help, no shame.",
+      "swedish": "Jag ber om hjälp, utan skam.",
+      "transliteration": "JAG BE r om HJÄLP, UTan SKAM.",
+      "category": "Success",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I finish one task, then celebrate.",
+      "swedish": "Jag slutför en uppgift, och firar.",
+      "transliteration": "JAG SLUTFÖR en UPPgift, och FIrar.",
+      "category": "Success",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "My effort is my proof.",
+      "swedish": "Min ansträngning är mitt bevis.",
+      "transliteration": "MIN ANSTRÄNGning är MITT BEvis.",
+      "category": "Success",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I protect my time like money.",
+      "swedish": "Jag värnar min tid som om den vore pengar.",
+      "transliteration": "JAG VÄRNar MIN tid som OM den VOR e PENGar.",
+      "category": "Success",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I choose the next useful step.",
+      "swedish": "Jag väljer nästa steg som faktiskt hjälper.",
+      "transliteration": "JAG VÄLjer NÄSTA steg som fakTISKT hjälPER.",
+      "category": "Success",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I want to understand the why.",
+      "swedish": "Jag vill förstå varför, inte bara hur.",
+      "transliteration": "JaG VILL förstå VARFÖR, INTE bara HUR.",
+      "category": "Purpose",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "What's the main reason for this?",
+      "swedish": "Vad är huvudorsaken till det här?",
+      "transliteration": "VAD är HUVUDORSAKEN TILL DET HÄR?",
+      "category": "Purpose",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I need this to avoid mistakes.",
+      "swedish": "Jag behöver det här för att slippa göra fel.",
+      "transliteration": "JAG BEHÖVER det HÄR FÖR att SLIPpa GÖra FEl.",
+      "category": "Purpose",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Use it so I can follow along.",
+      "swedish": "Använd det så jag hänger med.",
+      "transliteration": "ANVÄND det SÅ jag HÄNGER MED.",
+      "category": "Purpose",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Help me set a clear intention.",
+      "swedish": "Hjälp mig formulera en tydlig avsikt.",
+      "transliteration": "HJÄLP mig FORMUlera en TYDLIG AVSIKT.",
+      "category": "Purpose",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "What benefit will I get from this?",
+      "swedish": "Vilken nytta får jag av det här?",
+      "transliteration": "VILken NYTTA FÅR jag AV det HÄR?",
+      "category": "Purpose",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "I want to do it the right way.",
+      "swedish": "Jag vill göra det på rätt sätt.",
+      "transliteration": "JAG VILL GÖRA det PÅ RÄTT SÄTT.",
+      "category": "Purpose",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Let your habits speak for you.",
+      "swedish": "Låt dina vanor tala för dig.",
+      "transliteration": "LÅt dina VANor TALA för DIG.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "If it costs peace, it’s too much.",
+      "swedish": "Om det kostar frid, är det för mycket.",
+      "transliteration": "Om det KOSTar FRID, är det FÖR MYCKET.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Choose the long view, not the panic.",
+      "swedish": "Välj längre sikt, inte paniken.",
+      "transliteration": "VÄlj LÄngre SIKt, INTE PAniKen.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Keep your promises to yourself too.",
+      "swedish": "Håll också dina löften till dig själv.",
+      "transliteration": "HÅll också dina LÖften till DIG SJÄlv.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Know what to ignore, and rest.",
+      "swedish": "Välj vad du ska bortse från, och vila.",
+      "transliteration": "VÄlj VAD du ska BORTse FRÅN, och VILA.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Your body often knows first.",
+      "swedish": "Kroppen vet ofta först.",
+      "transliteration": "KRoppen VET OFta först.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "Be brave enough to change direction.",
+      "swedish": "Var modig nog att byta riktning.",
+      "transliteration": "VAR MODig nog att BYta RIKtning.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T02:58:22.272716"
     }
   ],
-  "last_updated": "2026-12-08T05:49:58.587649"
+  "last_updated": "2026-12-09T02:58:22.272716"
 }
