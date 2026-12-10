@@ -879,7 +879,39 @@
     {
       "category": "Wisdom",
       "date": "2026-12-09"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Confidence",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-10"
     }
   ],
-  "last_updated": "2026-12-09T02:58:22.293402"
+  "last_updated": "2026-12-10T07:08:11.197079"
 }

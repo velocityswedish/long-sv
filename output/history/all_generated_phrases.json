@@ -23955,7 +23955,399 @@
       "transliteration": "VAR MODig nog att BYta RIKtning.",
       "category": "Wisdom",
       "generated_at": "2026-12-09T02:58:22.272716"
+    },
+    {
+      "english": "What cake is your favorite today?",
+      "swedish": "Vilken tårta är din favorit i dag?",
+      "transliteration": "VIL-kən TÅR-ta är din FA-vo-rit i DAG?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Is this pastry made here?",
+      "swedish": "Är det här bakverket gjort här?",
+      "transliteration": "ÄR det HÄR BAK-ver-ket GJORT HÄR?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Can I see the ingredient list?",
+      "swedish": "Kan jag få se ingredienslistan, tack?",
+      "transliteration": "KAN jag få SE IN-gre-diens-LIS-tan, TACK?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Do you have something dairy-free?",
+      "swedish": "Har ni något som är helt utan mjölkprodukter?",
+      "transliteration": "HAR ni NÅ-got som är HELT UTAN MJÖLK-produk-ter?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Could I get it warmed up?",
+      "swedish": "Kan du värma den lite, tack?",
+      "transliteration": "KAN du VÄR-ma den LITE, TACK?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "What roast do you serve right now?",
+      "swedish": "Vilken malning använder ni i kaffet just nu?",
+      "transliteration": "VIL-kən MAL-ning AN-vän-der ni i KA-fet JUS-t nu?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "This latte looks perfectly foamy.",
+      "swedish": "Den här lattan ser helt perfekt skummig ut.",
+      "transliteration": "DEN här LAT-tan SER HELT per-fekt SKUM-mig UT.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Can I see allergen ingredients?",
+      "swedish": "Kan jag få allergeninformationen, tack?",
+      "transliteration": "Kan jag få ALLERGENinformationen, TACK?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Do you have vegan options tonight?",
+      "swedish": "Har ni veganska alternativ i kväll?",
+      "transliteration": "Har ni VE GANSKA alternativ i KVÄLL?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Is there a mild sauce option?",
+      "swedish": "Finns det en mild sås också?",
+      "transliteration": "FINS det en mild SÅS också?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "What sauces go with this dish?",
+      "swedish": "Vilka såser ingår till den här rätten?",
+      "transliteration": "Vil-ka SÅ- ser in-går till den HÄR rät-ten?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Do you have a fish dish?",
+      "swedish": "Har ni något fiskalternativ?",
+      "transliteration": "Har ni nå-got FISKalternativ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "I’d like chicken without skin.",
+      "swedish": "Jag vill ha kyckling utan skinn, tack.",
+      "transliteration": "Jag vill ha K YCK ling UTAN SKINN, TACK.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Can I swap the side salad?",
+      "swedish": "Kan jag byta till en annan tillbehör, tack?",
+      "transliteration": "Kan jag BYTA till en ANNan till-bE HÖR, TACK?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Can we trade playlists tonight?",
+      "swedish": "Kan vi byta spellistor ikväll?",
+      "transliteration": "Kan vi BYTA spellistor IKVÄLL?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "I feel a spark when we talk.",
+      "swedish": "Jag känner en gnista när vi pratar.",
+      "transliteration": "Jag KÄNNER en GNISTA när vi PRATAR.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "What’s your favorite date snack?",
+      "swedish": "Vad är din favorit-dejt-snack?",
+      "transliteration": "VAD är din FAVOrit-DEJT-snack?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Let’s meet somewhere with good lights.",
+      "swedish": "Låt oss ses någonstans med bra ljus.",
+      "transliteration": "LÅT oss ses NÅGONstans med bra LJUS.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "I like your vibe, honestly.",
+      "swedish": "Jag gillar din vibe, ärligt talat.",
+      "transliteration": "Jag GILLAR din VIBE, ÄRLIGT TALAT.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Would you want to cuddle and watch?",
+      "swedish": "Skulle du vilja mysa och titta på något?",
+      "transliteration": "Skulle du VILJA MYsa och TITTA på NÅGOT?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Let me take you out for ramen.",
+      "swedish": "Låt mig bjuda dig på ramen.",
+      "transliteration": "LÅT mig BJUDa dig på RAMEN.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Hi, can you talk quietly now?",
+      "swedish": "Hej, kan du prata lite lugnt nu?",
+      "transliteration": "Hej, kan du PRATA lite LUGNT nu?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "I’m outside your building, okay?",
+      "swedish": "Jag är utanför ditt hus, okej?",
+      "transliteration": "Jag är utanför ditt HUS, Okej?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Please text me when you arrive.",
+      "swedish": "Snälla, sms:a mig när du har kommit fram.",
+      "transliteration": "Snälla, SMS:a mig när du har KOMMIT fram.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Did you get my voicemail yet?",
+      "swedish": "Har du hunnit lyssna på mitt röstmeddelande?",
+      "transliteration": "Har du HUNNIT lyssna på mitt RÖSTmeddelande?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "I need your email for the form.",
+      "swedish": "Jag behöver din e-post för blanketten.",
+      "transliteration": "Jag BEHÖVER din E-POST för BLANKETTEN.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Can we keep this short, please?",
+      "swedish": "Kan vi hålla det kort, snälla?",
+      "transliteration": "Kan vi HÅLLA det KORT, SNÄLLA?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Sorry, I’m driving, call later.",
+      "swedish": "Förlåt, jag kör bil, ring senare.",
+      "transliteration": "Förlåt, jag KÖR bil, RING senare.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Which day works best for you?",
+      "swedish": "Vilken dag passar dig bäst?",
+      "transliteration": "VIL-kEN dag PAS-sar dig BÄST?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "How about meeting at noon?",
+      "swedish": "Hur låter det med att ses klockan tolv?",
+      "transliteration": "HUR LÅ-ter det med att SES KLOCK-an TOLV?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Do you want to plan a Sunday walk?",
+      "swedish": "Vill du planera en söndagspromenad?",
+      "transliteration": "VILL du pla-ne-ra en SÖN-dags-pro-me-nad?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Should we do it on my day off?",
+      "swedish": "Ska vi göra det på min lediga dag?",
+      "transliteration": "SKA vi GÖ-ra det på MIN LE-di-ga DAG?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "I can meet anywhere downtown.",
+      "swedish": "Jag kan ses var som helst i centrum.",
+      "transliteration": "JAG kan SES var som HELST i CEN-trum.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Let s confirm the time by text.",
+      "swedish": "Låt oss bekräfta tiden via sms.",
+      "transliteration": "LÅT OSS beKRÄF-ta TI-den VIA SMS.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Can we set a deadline for this?",
+      "swedish": "Kan vi sätta en tidsgräns för det här?",
+      "transliteration": "KAN vi SÄT-ta en TIDS-gräns för det HÄR?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Hi there, how’s your day going?",
+      "swedish": "Hej, hur går din dag?",
+      "transliteration": "Hej, hur går din DAG?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "We haven’t talked yet, I think.",
+      "swedish": "Vi har inte pratat än, tror jag.",
+      "transliteration": "Vi har inte PRATat ÄN, tror jag.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "What’s your story, where are you headed?",
+      "swedish": "Vad är din historia, var är du på väg?",
+      "transliteration": "VaD är din HIsTORia, var är du på VÄG?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "I’m really glad you came today.",
+      "swedish": "Jag är verkligen glad att du kom idag.",
+      "transliteration": "Jag är VERKLigen glad att du KOM i DAG.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Can we exchange contacts after this?",
+      "swedish": "Kan vi utbyta kontaktuppgifter efteråt?",
+      "transliteration": "Kan vi uTBYta KONTAKTuppgif ter eFTeråt?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "That’s a great idea, tell me more.",
+      "swedish": "Det där låter som en bra idé, berätta mer.",
+      "transliteration": "Det där LÅter som en BRA iDÉ, beRÄtta mer.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "I love meeting friendly new people.",
+      "swedish": "Jag tycker om att träffa trevliga nya människor.",
+      "transliteration": "Jag TYCKer om att TRÄffa TREVliga nya männisKOR.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "I make room for my confidence.",
+      "swedish": "Jag gör plats för min självsäkerhet.",
+      "transliteration": "Jag gör PLATS för min SJÄLVsäKERhet.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "My calm voice still sounds strong.",
+      "swedish": "Min lugna röst låter ändå stark.",
+      "transliteration": "Min LUGNA röst låter ÄNDA stark.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "I can be confident and kind.",
+      "swedish": "Jag kan vara självsäker och snäll.",
+      "transliteration": "Jag kan vara SJÄLvsäKER och S NÄLL.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "I trust today’s version of me.",
+      "swedish": "Jag litar på min version av idag.",
+      "transliteration": "Jag LI tar på min VERsion av iDAG.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "I answer slowly, clearly, on purpose.",
+      "swedish": "Jag svarar långsamt, tydligt, med mening.",
+      "transliteration": "Jag SVARar LANgsamt, TYdligt, med MENing.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "I let my wins count, out loud.",
+      "swedish": "Jag låter mina vinster räknas, högt.",
+      "transliteration": "Jag låter miNA VINster räkNAs, HÖGT.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "I don’t rush, I choose.",
+      "swedish": "Jag stressar inte, jag väljer.",
+      "transliteration": "Jag STRESSar inte, jag VÄLjer.",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "All good, I’m here now.",
+      "swedish": "Allt bra, jag är här nu.",
+      "transliteration": "ALlt bra, jag ÄR hÄr nu",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "You’re quick, I like that.",
+      "swedish": "Du är snabb, det gillar jag.",
+      "transliteration": "DU är SNABB, det GILLAR jag",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Let’s do it, right now.",
+      "swedish": "Vi kör, bara nu.",
+      "transliteration": "vi KÖR, bara NU",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "I’m not feeling it today.",
+      "swedish": "Jag känner inte för det idag.",
+      "transliteration": "jag KÄNNER inte FÖR det IDag",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "Give me two minutes, please.",
+      "swedish": "Ge mig två minuter, snälla.",
+      "transliteration": "GE mig tvÅ MINUter, SNÄlla",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "That’s on you, not me.",
+      "swedish": "Det är ditt ansvar, inte mitt.",
+      "transliteration": "det ÄR ditt ANsvar, inte MITT",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T07:08:11.175144"
+    },
+    {
+      "english": "I’m dead, I can’t anymore.",
+      "swedish": "Jag är helt slut, jag orkar inte.",
+      "transliteration": "jag ÄR Helt SLUT, jag ORkar inte",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T07:08:11.175144"
     }
   ],
-  "last_updated": "2026-12-09T02:58:22.272716"
+  "last_updated": "2026-12-10T07:08:11.175144"
 }
