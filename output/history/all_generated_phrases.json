@@ -25131,7 +25131,399 @@
       "transliteration": "DET är VARmre VID lunchTID än i MORse",
       "category": "Weather & Small Talk",
       "generated_at": "2026-12-12T09:02:22.120204"
+    },
+    {
+      "english": "Can we meet in Room 3?",
+      "swedish": "Kan vi ses i rum tre?",
+      "transliteration": "kan vi ses i rum TRE",
+      "category": "Work & Office",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I need to print this today.",
+      "swedish": "Jag behöver skriva ut detta idag.",
+      "transliteration": "jag NEED-er SKRIV-a UT DET-ta ID-ag",
+      "category": "Work & Office",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Do you have a desk available?",
+      "swedish": "Har du en ledig arbetsplats?",
+      "transliteration": "har du en LED-ig AR-bets-plats",
+      "category": "Work & Office",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Where do I request office keys?",
+      "swedish": "Var ansöker jag om kontorsnycklar?",
+      "transliteration": "var an-SÖ-ker jag OM KON-tors-NYCK-lar",
+      "category": "Work & Office",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I can’t log in with SSO.",
+      "swedish": "Jag kan inte logga in med SSO.",
+      "transliteration": "jag kan INTE LOG-ga IN med ess-oh",
+      "category": "Work & Office",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Please book me for the training.",
+      "swedish": "Snälla boka in mig på utbildningen.",
+      "transliteration": "snäl-la BO-ka in MIG på UT-bild-ningen",
+      "category": "Work & Office",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Can you send the access badge form?",
+      "swedish": "Kan du skicka blanketten för åtkomstkort?",
+      "transliteration": "kan du SKICK-a BLANKET-ten för ÅT-komst-KORT",
+      "category": "Work & Office",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Sorry, where can I pick up a bus?",
+      "swedish": "Ursäkta, var kan jag ta bussen?",
+      "transliteration": "Ursäkta, var kan jag ta BUSsen?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Which way should I walk to the park?",
+      "swedish": "Åt vilket håll ska jag gå till parken?",
+      "transliteration": "Åt vilket HÅLL ska jag gå TILL parken?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Is there a pedestrian crossing nearby?",
+      "swedish": "Finns det ett övergångsställe i närheten?",
+      "transliteration": "FINns det ett överGÅNGSställe i närheten?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "How do I get to the nearest bridge?",
+      "swedish": "Hur tar jag mig till närmaste bron?",
+      "transliteration": "HUR tar jag mig till närmaste BRON?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "What’s the best stop for the mall?",
+      "swedish": "Vilken hållplats ska jag kliva av vid köpcentret?",
+      "transliteration": "VILken HÅLLplats ska jag kliva AV vid KÖPcenTret?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Can you tell me where to turn for tram?",
+      "swedish": "Var ska jag svänga för spårvagnen?",
+      "transliteration": "VAR ska jag SVÄNGA för SPÅRvagnen?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I’m lost, can you help me orient?",
+      "swedish": "Jag är vilse, kan du hjälpa mig att hitta rätt?",
+      "transliteration": "Jag är VILse, kan du HJÄLpa mig att HITta rätt?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I practice self-respect, daily",
+      "swedish": "Jag övar självrespekt varje dag.",
+      "transliteration": "Jag övar SJÄLV-respekt VARJE DAG.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Be kind to your future self",
+      "swedish": "Var snäll mot ditt framtida jag, även i små saker.",
+      "transliteration": "VAR snäll mot ditt FRAMtida JAG, Även i SMÅ SÅker.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Choose one habit, and stick",
+      "swedish": "Välj en vana, och håll fast.",
+      "transliteration": "Välj en VANA, och HÅLL fast.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Fix what you can, ignore the rest",
+      "swedish": "Fixa det du kan, släpp resten.",
+      "transliteration": "FIxa det du kan, SLÏPP res-ten.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Clean up one thought, right now",
+      "swedish": "Rensa en tanke just nu, och gå vidare.",
+      "transliteration": "RENsa en TANke JUSSt nu, och GÅ VIDare.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I say no, and mean it",
+      "swedish": "Jag säger nej, och menar det.",
+      "transliteration": "Jag SÄGER NEJ, och ME-nar det.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "My standards are for me",
+      "swedish": "Mina krav är till för mig.",
+      "transliteration": "MIna KRA V är till FÖR mig.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Count blessings, then breathe slowly.",
+      "swedish": "Räkna dina välsignelser, andas långsamt.",
+      "transliteration": "RÄKNA dina VÄLSIGNELSER, AN-das LÅNG-samt.",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Let laughter out, even quietly.",
+      "swedish": "Släpp fram skrattet, även tyst.",
+      "transliteration": "SLÄPP fram S KRÄT-tet, ÄVEN tyst.",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Make one space for peace.",
+      "swedish": "Skapa en liten plats för frid.",
+      "transliteration": "SKAP-a en LIT-en PLATS för FRID.",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Choose the easier next step.",
+      "swedish": "Välj nästa steg som känns lättare.",
+      "transliteration": "VÄLJ NÄSTA steg som KÄNNS LÄT-tare.",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Turn on music, let it lift you.",
+      "swedish": "Sätt på musik, låt den lyfta dig.",
+      "transliteration": "SÄTT på MU-SIK, låt DEN L YFT-a DIG.",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Say hello first, even to strangers.",
+      "swedish": "Säg hej först, även till främlingar.",
+      "transliteration": "SÄG hej FÖRST, ÄVEN till FRÄM-lingar.",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Take a mindful sip of water.",
+      "swedish": "Ta en medveten klunk vatten.",
+      "transliteration": "TA en MED-ve-ten KLUNK VATTEN.",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I feel a wave of peace",
+      "swedish": "Jag känner en våg av frid",
+      "transliteration": "ja KÄnner en VÅG av FRID",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I’m disappointed, I wanted more",
+      "swedish": "Jag är besviken, jag ville ha mer",
+      "transliteration": "ja ÄR besviKen, ja VILle ha MER",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I feel cheerful, things look brighter",
+      "swedish": "Jag känner mig glad, det ser ljusare ut",
+      "transliteration": "ja KÄnner mig GLAD, det SER LJU-sare UT",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I’m getting angry, don’t push me",
+      "swedish": "Jag håller på att bli arg, sluta pressa",
+      "transliteration": "ja HÅller på att bli ARG, SLUta PRESSa",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "My mind is racing, I can’t rest",
+      "swedish": "Mitt huvud går i hundra, jag kan inte vila",
+      "transliteration": "MITt HUVud går i HUNdra, ja kan INTE VIla",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I’m quietly relieved it went okay",
+      "swedish": "Jag är tyst lättad, det gick ju bra",
+      "transliteration": "ja ÄR TYST LÄTTad, det GICK ju BRA",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I feel tender, I need comfort",
+      "swedish": "Jag känner mig öm, jag behöver lite tröst",
+      "transliteration": "ja KÄnner mig ÖM, ja beHÖver li-te TRÖST",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Yes, that's basically my view.",
+      "swedish": "Ja, det är ungefär så jag ser det.",
+      "transliteration": "Ja, det äR ungefÄr så JA jeR dET",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I agree, especially with your last point.",
+      "swedish": "Jag håller med, särskilt om din sista poäng.",
+      "transliteration": "Jag hÅller mEd, sÄrskilt om din sista PÅÄNG",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "That makes sense to me too.",
+      "swedish": "Det där känns rimligt för mig också.",
+      "transliteration": "Det dÄr kÄnns rImligt fÖr mig också",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "You're right, that's the key detail.",
+      "swedish": "Du har rätt, det är nyckeldetaljen.",
+      "transliteration": "Du hAr rÄtt, det äR N Y K E L dETaljen",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I totally get what you mean.",
+      "swedish": "Jag fattar precis vad du menar.",
+      "transliteration": "Jag fATtar prEcIS va du mEnar",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Honestly, I agree with you here.",
+      "swedish": "Ärligt talat, jag håller med dig här.",
+      "transliteration": "Ärligt tAlat, jag hÅller mEd dig HÄr",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "That sounds correct, in my opinion.",
+      "swedish": "Det låter rimligt, enligt mig.",
+      "transliteration": "Det lÅter rImligt, enLIGT mig",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Joy, right now, feels unstoppable.",
+      "swedish": "Glädje, just nu, känns ostoppbar.",
+      "transliteration": "GLÄd-je, JUST nu, KÄNNS OSTOPP-bar.",
+      "category": "Joy",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I feel lighter when I choose joy.",
+      "swedish": "Jag blir lättare när jag väljer glädje.",
+      "transliteration": "JAG BLIR LÄT-ta-re när JAG VÄL-jer GLÄd-je.",
+      "category": "Joy",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "A tiny win turned into joy.",
+      "swedish": "En liten vinst blev till glädje.",
+      "transliteration": "EN LIT-en VINST BLEV till GLÄd-je.",
+      "category": "Joy",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "My heart is smiling, honestly.",
+      "swedish": "Mitt hjärta ler, på riktigt.",
+      "transliteration": "MITT JÄR-ta LER, PÅ RIK-tigt.",
+      "category": "Joy",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "Joy makes my voice sound kinder.",
+      "swedish": "Glädje får min röst att låta snällare.",
+      "transliteration": "GLÄd-je FÅR min RÖST att LÅ-ta SNÄL-la-re.",
+      "category": "Joy",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I catch joy in everyday sounds.",
+      "swedish": "Jag fångar glädje i vardagens ljud.",
+      "transliteration": "JAG FÅNG-ar GLÄd-je i VAR-da-gens LJUD.",
+      "category": "Joy",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "This warmth in me is joy.",
+      "swedish": "Den här värmen i mig är glädje.",
+      "transliteration": "DEN HÄR VÄRMEN i MIG är GLÄd-je.",
+      "category": "Joy",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I plan a hobby date with myself.",
+      "swedish": "Jag bokar en hobbydate med mig själv.",
+      "transliteration": "Jag BOkar en HOBBydahT med mig SJÄLV.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I doodle while my tea steeps.",
+      "swedish": "Jag kladdar medan mitt te drar.",
+      "transliteration": "Jag KLADdar MEDans MITT te drar.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I try puzzles, then I stop.",
+      "swedish": "Jag pusslar lite, sen slutar jag.",
+      "transliteration": "Jag PUSSlar lite, sen SLUTar jag.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I practice with playlists at home.",
+      "swedish": "Jag tränar med spellistor hemma.",
+      "transliteration": "Jag TRÄnar med SPELlistor HEMma.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I make time for creative mess.",
+      "swedish": "Jag tar plats för kreativt kladd.",
+      "transliteration": "Jag tar PLATS för KREAtivt KLADD.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I take photos of small details.",
+      "swedish": "Jag fotar små detaljer, bara för att.",
+      "transliteration": "Jag FOtar små DETAljer, baRA för att.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T07:04:34.254329"
+    },
+    {
+      "english": "I brew something new, then relax.",
+      "swedish": "Jag brygger något nytt, sen slappnar jag av.",
+      "transliteration": "Jag BRYgger NÅgot nytt, sen slappnar jag AV.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T07:04:34.254329"
     }
   ],
-  "last_updated": "2026-12-12T09:02:22.120204"
+  "last_updated": "2026-12-13T07:04:34.254329"
 }
