@@ -1071,7 +1071,39 @@
     {
       "category": "Hotel & Accommodation",
       "date": "2026-12-15"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-16"
     }
   ],
-  "last_updated": "2026-12-15T13:30:42.942359"
+  "last_updated": "2026-12-16T08:11:43.338147"
 }
