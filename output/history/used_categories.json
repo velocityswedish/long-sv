@@ -1263,7 +1263,39 @@
     {
       "category": "Strength",
       "date": "2026-12-19"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Courage",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-20"
     }
   ],
-  "last_updated": "2026-12-19T20:31:14.294616"
+  "last_updated": "2026-12-20T20:44:38.460242"
 }

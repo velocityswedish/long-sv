@@ -28659,7 +28659,399 @@
       "transliteration": "jag VIlar, och sen GAR jag TIlbaks TILL JOBbet",
       "category": "Strength",
       "generated_at": "2026-12-19T20:31:14.271208"
+    },
+    {
+      "english": "Can I check availability for tonight?",
+      "swedish": "Kan jag kolla om ni har lediga rum för ikväll?",
+      "transliteration": "Kan jag KOL-la om ni HAR le-di-ga rum för IK-väll?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "What’s included in the room rate?",
+      "swedish": "Vad ingår i priset för rummet?",
+      "transliteration": "VAD in-går i PRIset för RUMmet?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Is breakfast included with my booking?",
+      "swedish": "Ingår frukost i min bokning?",
+      "transliteration": "InGÅR FRU-kost i min bok-ning?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Could I get a non-smoking room?",
+      "swedish": "Kan jag få ett rum för icke-rökare?",
+      "transliteration": "Kan jag få ETT rum för ICKE-rö-ka-re?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Is there parking for a van?",
+      "swedish": "Finns det parkering för en minibuss eller skåpbil?",
+      "transliteration": "FINNS det PAR-ker-ing för en MIN-i-buss el-ler SKÅP-bil?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Where can I get fresh ice?",
+      "swedish": "Var kan jag få tag på färsk is?",
+      "transliteration": "VAR kan jag få tag på FÄRSK is?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Do you have room service?",
+      "swedish": "Har ni rumsservice?",
+      "transliteration": "Har ni RUMS-ser-vice?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "I can learn, even on tired days.",
+      "swedish": "Jag kan lära mig, även när jag är trött.",
+      "transliteration": "Jag kan LÄRA mig, EVE NÄR jag är TRÖTT.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Your encouragement helps me start right now.",
+      "swedish": "Ditt pepp gör att jag vågar börja nu.",
+      "transliteration": "DITT pepp gör att jag VÅGAR börja NU.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Small steps, big meaning for me.",
+      "swedish": "Små steg, stor mening för mig.",
+      "transliteration": "SMÅ steg, stor MENING för mig.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "I’m inspired by your steady calm.",
+      "swedish": "Jag blir inspirerad av din stadig lugn.",
+      "transliteration": "Jag blir inspirerad av DIN STADIG LUgn.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Today, I choose action over overthinking.",
+      "swedish": "Idag väljer jag handling före grubblerier.",
+      "transliteration": "IDAG väljer jag HANdling före GRUBBLERIER.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Thanks, your words make room for hope.",
+      "swedish": "Tack, dina ord gör plats för hopp.",
+      "transliteration": "TACK, DI NA ord gör PLATS för HOPP.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "I’m ready to try, no pressure.",
+      "swedish": "Jag är redo att försöka, utan press.",
+      "transliteration": "Jag är REDO att FÖRSÖKA, UTAN PRESS.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Are you free this weekend, maybe?",
+      "swedish": "Är du ledig i helgen, kanske?",
+      "transliteration": "Är du LEDIG i HElgen, KANSKE?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "I’d love to meet for a drink.",
+      "swedish": "Jag skulle gärna ses över en drink.",
+      "transliteration": "Jag SKULLE gärna SES över EN DRINK.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "You seem fun, what’s your story?",
+      "swedish": "Du verkar rolig, vad har du för historia?",
+      "transliteration": "Du VE**rkar ROlig, VAD har du för HIsTORIA?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Can I call you later tonight?",
+      "swedish": "Kan jag ringa dig senare ikväll?",
+      "transliteration": "KAN jag RINGA dig SENARe ikväll?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "I like your laugh, it’s real.",
+      "swedish": "Jag gillar ditt skratt, det känns äkta.",
+      "transliteration": "Jag GIL**lar ditt SKRATT, det KÄNNS ÄKTA.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "What do you do for fun?",
+      "swedish": "Vad gör du för att ha kul?",
+      "transliteration": "VAD gör du för att ha KUL?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Let’s go somewhere spontaneous tonight.",
+      "swedish": "Låt oss hitta på något spontant ikväll.",
+      "transliteration": "LÅt OSS HITta på NÅt SPONtant IKväll.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "What breads are quickest to slice?",
+      "swedish": "Vilket bröd är snabbast att skära?",
+      "transliteration": "Vilket BROD är SNABBAST att SKËRA?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Do you have any savory buns?",
+      "swedish": "Har ni några matiga bullar?",
+      "transliteration": "Har ni NÅGRA MÂTIGA BULLAR?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "I want a pastry with less sugar.",
+      "swedish": "Jag vill ha ett bakverk med mindre socker.",
+      "transliteration": "Jag VILL ha ETT BÄRVERK med MINDRE SOCKER.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Can I get a cappuccino size up?",
+      "swedish": "Kan jag få en större cappuccino?",
+      "transliteration": "Kan jag FÅ en STÖRRE kaPPUcCHino?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Is there a free taste of coffee?",
+      "swedish": "Finns det en liten smak av kaffe?",
+      "transliteration": "FINNS det en LITEN smak av KAFfe?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "What’s your newest bakery special today?",
+      "swedish": "Vad är dagens nyaste bageri-specialitet?",
+      "transliteration": "Vad är DAgenS NYAste BAGeRi-speCIALitet?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Do you have gluten-free cakes right now?",
+      "swedish": "Har ni glutenfria tårtor just nu?",
+      "transliteration": "Har ni GYU-lutenFRIA TARToR JUS T NU?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Where can we hang the banner?",
+      "swedish": "Var kan vi hänga banderollen?",
+      "transliteration": "VAR kan vi HÄNGA banden-RO-Len?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Tell me when the fireworks start.",
+      "swedish": "Säg till när fyrverkerierna börjar.",
+      "transliteration": "SÄG till NÄR FYR-VER-KE-Ri-er-na BÖRJAR.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Do you want sweet or salty snacks?",
+      "swedish": "Vill du ha sött eller salt tilltugg?",
+      "transliteration": "VILL du HA SÖTT el-le SALT TIL-LTUGG?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Shall we make a group cheers?",
+      "swedish": "Ska vi göra en gemensam skål?",
+      "transliteration": "SKA vi GÖRA en ge-MEN-SAM SKÅL?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "That song reminds me of us.",
+      "swedish": "Den låten påminner mig om oss.",
+      "transliteration": "DEN LÅ-ten PÅ-MIN-ner mig OM OSS.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Who has the matches or lighter?",
+      "swedish": "Vem har tändstickor eller tändare?",
+      "transliteration": "VEM har TÄN D-stick-or el-ler TÄN-Da-re?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "We should check the lights, quick.",
+      "swedish": "Vi måste kolla belysningen, snabbt.",
+      "transliteration": "vi MÅSTE KOLLA be-LYS-NING-en, SNABBT.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Is this dish gluten-free?",
+      "swedish": "Är den här rätten glutenfri?",
+      "transliteration": "ÄR den HÄR RÄTTEN glutenfri?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Can I have it less salty?",
+      "swedish": "Kan jag få den mindre salt?",
+      "transliteration": "KAN jag FÅ den minDRRE SALT?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Do you have a side salad today?",
+      "swedish": "Har ni en sidosallad idag?",
+      "transliteration": "HAR ni en SIdosallad iDAG?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "What’s the chef’s recommendation?",
+      "swedish": "Vad rekommenderar kocken?",
+      "transliteration": "VAD reKOMmenDERar KOCken?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "I’ll take the vegetarian pasta.",
+      "swedish": "Jag tar den vegetariska pastan.",
+      "transliteration": "JAG TAR den VEGETAriska pasTAN.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Can we split one main dish?",
+      "swedish": "Kan vi dela på en varmrätt?",
+      "transliteration": "KAN vi deLA PÅ en VARmrätt?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Do you have vegetarian gravy or sauce?",
+      "swedish": "Har ni vegetariskt sås till?",
+      "transliteration": "HAR ni VEGETAriskt SÅS till?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Text the truth, even if brief.",
+      "swedish": "Skriv sanningen, även om den är kort.",
+      "transliteration": "Skriv SANNINGEN, ÄVEN om den är kort.",
+      "category": "Courage",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Apologize now, then stop overexplaining.",
+      "swedish": "Be om ursäkt nu, och sluta överförklara.",
+      "transliteration": "Be om URSÄKT nu, och SLUTA överförklara.",
+      "category": "Courage",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Say hello first, then ask for help.",
+      "swedish": "Säg hej först, och be om hjälp.",
+      "transliteration": "Säg HEJ först, och be om HJÄLP.",
+      "category": "Courage",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Choose the honest boundary, today.",
+      "swedish": "Välj en ärlig gräns, idag.",
+      "transliteration": "Välj en ÄRLIG gräns, IDAG.",
+      "category": "Courage",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Hold the stare, speak slowly.",
+      "swedish": "Håll blicken, prata långsamt.",
+      "transliteration": "HÅLL blicken, prata LÅNGSAMT.",
+      "category": "Courage",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Leave the room if it turns harsh.",
+      "swedish": "Gå därifrån om det blir hårt tonläge.",
+      "transliteration": "GÅ därifrån om det BLIR hårt tonläge.",
+      "category": "Courage",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Ask the awkward thing with kindness.",
+      "swedish": "Fråga den svåra grejen, vänligt.",
+      "transliteration": "FRÅGA den SVÅRA grejen, VÄNLIGT.",
+      "category": "Courage",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "What’s the price for this brand?",
+      "swedish": "Vad kostar den här märkesvaran?",
+      "transliteration": "VAD KOSTAR DEN HÄR MÄRKESVARAN?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Is the price shown tax included?",
+      "swedish": "Står det här priset inklusive moms?",
+      "transliteration": "STÅR DET HÄR PRISET INKLUSIVE MOMS?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Can I get a small discount today?",
+      "swedish": "Kan jag få lite rabatt idag?",
+      "transliteration": "KAN JAG FÅ LITE RABATT IDAG?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Is this a limited-time offer price?",
+      "swedish": "Är det här priset bara för kampanj?",
+      "transliteration": "ÄR DET HÄR PRISET BARA FÖR KAMPANJ?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Do you match competitor prices?",
+      "swedish": "Matchar ni priser från andra butiker?",
+      "transliteration": "MATCHAR NI PRISER FRÅN ANDRA BUTIKER?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Does this item have any promotions?",
+      "swedish": "Finns det någon rea på den här?",
+      "transliteration": "FINNS DET NÅGON REA PÅ DEN HÄR?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "How much is it with the warranty?",
+      "swedish": "Vad kostar den med garanti också?",
+      "transliteration": "VAD KOSTAR DEN MED GARANTI OCKSÅ?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T20:44:38.435415"
     }
   ],
-  "last_updated": "2026-12-19T20:31:14.271208"
+  "last_updated": "2026-12-20T20:44:38.435415"
 }
