@@ -29051,7 +29051,399 @@
       "transliteration": "VAD KOSTAR DEN MED GARANTI OCKSÅ?",
       "category": "Shopping & Prices",
       "generated_at": "2026-12-20T20:44:38.435415"
+    },
+    {
+      "english": "Let your shoulders be heavy, not tense.",
+      "swedish": "Låt axlarna vara tunga, inte spända.",
+      "transliteration": "LÅt AKslarna vara TUNga, INte SPÄNda",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Soften your jaw, right now, quietly.",
+      "swedish": "Mjuka upp käken, just nu, tyst.",
+      "transliteration": "MJUka upp KÄKen, JUSSt nu, TYST",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Choose one slow inhale, then exhale.",
+      "swedish": "Välj en långsam inandning, sen utandning.",
+      "transliteration": "VÄlj en LÅngsam INandning, sen UTandning",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Unclench your tongue, feel space.",
+      "swedish": "Släpp tungan, känn utrymme.",
+      "transliteration": "SLÄPP TUNgan, känn UTRYMME",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Name the feeling, not the fight.",
+      "swedish": "Sätt ord på känslan, inte kampen.",
+      "transliteration": "SÄTT ord på KÄnslan, INte KAMpen",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I can be calm in motion.",
+      "swedish": "Jag kan vara lugn även när jag rör mig.",
+      "transliteration": "JAG kan va LUgn Även när jag RÖr mig",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Return to the next kind step.",
+      "swedish": "Återvänd till nästa snälla steg.",
+      "transliteration": "ÅTERvänd till NÄSTA SNÄLla STeg",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I drink water after waking up",
+      "swedish": "Jag dricker vatten direkt efter att jag vaknar.",
+      "transliteration": "Jag DRICKer VATten DIREKT efter att jag VAKnar.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I shower, then I choose my outfit",
+      "swedish": "Jag duschar, sen väljer jag min outfit.",
+      "transliteration": "Jag DUSchar, sen VÄLjer jag MIN OUTfit.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I open the window for fresh air",
+      "swedish": "Jag öppnar fönstret för frisk luft.",
+      "transliteration": "Jag ÖPPnar FÖnstret för FRISK luft.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I start a load of laundry",
+      "swedish": "Jag startar en tvättmaskin.",
+      "transliteration": "Jag STARTar en T VÄTTmaskin.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I check my keys, wallet, and phone",
+      "swedish": "Jag dubbelkollar nycklar, plånbok och telefon.",
+      "transliteration": "Jag DUBbelkollar NYcklar, PLÅnbok och TElefon.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I make coffee, then I eat",
+      "swedish": "Jag gör kaffe, och sen äter jag något enkelt.",
+      "transliteration": "Jag GÖR KAFfe, och sen ÄTER jag NÅt enkelt.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I reply to one important message first",
+      "swedish": "Jag svarar på ett viktigt meddelande först.",
+      "transliteration": "Jag SVArar på ETT VIKtigt MEDdelande FÖRST.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I need a plan for tonight",
+      "swedish": "Jag behöver en plan för ikväll",
+      "transliteration": "Jag beHÖver en plan för iKVÄLL",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "What time works best for you?",
+      "swedish": "Vilken tid passar dig bäst?",
+      "transliteration": "VILken tid PASsar dig BÄST",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Let’s pick a day and lock it",
+      "swedish": "Låt oss välja en dag, och spika den",
+      "transliteration": "LÅt oss VÄlja en DAG, och SPIka den",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Can we plan this for next week?",
+      "swedish": "Kan vi planera det till nästa vecka?",
+      "transliteration": "KAN vi planera det till NÄSTa VECKa",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I’ll send a couple of time options",
+      "swedish": "Jag skickar två eller tre tidsförslag",
+      "transliteration": "Jag SKEckar två el ler tre TIDSförslag",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Let’s meet after the movie ends",
+      "swedish": "Vi ses efter att filmen är slut",
+      "transliteration": "Vi ses EFter att FILmen är SLUT",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Do you prefer weekdays or weekends?",
+      "swedish": "Föredrar du vardagar eller helger?",
+      "transliteration": "FÖreDrar du VARdAgar el ler HELger",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Be right back, don’t start without me.",
+      "swedish": "Jag är tillbaka snart, börja inte utan mig.",
+      "transliteration": "Jag äR baKATsnart, bÖrja inte uTan miG.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I’m good, just a bit tired.",
+      "swedish": "Jag är okej, bara lite trött.",
+      "transliteration": "Jag äR oKEj, baRa lite TRÖT.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Same, I can’t focus right now.",
+      "swedish": "Exakt så, jag kan inte koncentrera mig nu.",
+      "transliteration": "AKSAKT så, jag kan inte koncenTRERA mig nu.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Let’s make it quick and easy.",
+      "swedish": "Vi kör snabbt och enkelt, bara så.",
+      "transliteration": "Vi Kör snABbt och enKelt, baRa så.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "That sounds like a you problem.",
+      "swedish": "Det där låter som ditt problem.",
+      "transliteration": "Det där LÅter som ditt PRObleM.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I’m not mad, just annoyed.",
+      "swedish": "Jag är inte arg, bara irriterad.",
+      "transliteration": "Jag äR inte ARG, baRa irriTeRAD.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Wait, how did that happen?",
+      "swedish": "Vänta, hur gick det till?",
+      "transliteration": "VÄNta, hur GICK det tiLL?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Unclench your teeth, right now",
+      "swedish": "Slappna av i käkarna, just nu.",
+      "transliteration": "Slappna AV i KÄKARna, JUSSt nu.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Relax your belly, soften the gut",
+      "swedish": "Mjukna i magen, släpp taget inuti.",
+      "transliteration": "MJukna i MAgen, släpp TAget INuti.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Feel the air on your nose",
+      "swedish": "Känn luften mot näsan, bara så.",
+      "transliteration": "KÄNn LUFTen moT NÄSan, BARA så.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Let your eyes blink slowly",
+      "swedish": "Blunda lite, blinka lugnt och långsamt.",
+      "transliteration": "BLUNda LIte, blinKA lugnt och långSamt.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Notice five things you can see",
+      "swedish": "Titta runt och hitta fem saker du ser.",
+      "transliteration": "TITta runt och HJälp fem SAKer du SER.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Notice four things you can touch",
+      "swedish": "Rör lätt vid det du har nära, fyra känslor räcker.",
+      "transliteration": "RÖr LÄtt VID det du HAR nära, FJÄra känsLOR räcker.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Name one feeling without judging",
+      "swedish": "Ge känslan ett namn, döm den inte.",
+      "transliteration": "GE känslan ETT namn, DOm den inte.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I belong here, right now.",
+      "swedish": "Jag hör hemma här, just nu.",
+      "transliteration": "JeG HÖR hemMA HäR, just NU.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I can say no, firmly.",
+      "swedish": "Jag kan säga nej, bestämt.",
+      "transliteration": "JaG kan sAJa NEj, BES-tämt.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I’ll take up space today.",
+      "swedish": "Jag tar plats idag, utan ursäkter.",
+      "transliteration": "JaG tar plats I DAG, utan UR-säk-ter.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I speak up before I shrink.",
+      "swedish": "Jag säger till innan jag krymper.",
+      "transliteration": "JaG SÄ-ger TILL innan jaG KRYmper.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I ask once, then I move.",
+      "swedish": "Jag frågar en gång, och går vidare.",
+      "transliteration": "JaG FRÅ-gar en GÅNG, och GÅR vidARE.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I’m calm, even when it’s messy.",
+      "swedish": "Jag är lugn, även när det blir rörigt.",
+      "transliteration": "JaG äR LUgn, ävEN när det blir RÖ-rigt.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I trust my body’s steady signal.",
+      "swedish": "Jag lyssnar på kroppens lugna signal.",
+      "transliteration": "JaG LYS-snar på KROppsens LU-na SIG-nal.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Can you call me back when free?",
+      "swedish": "Kan du ringa tillbaka när du är ledig?",
+      "transliteration": "Kan du RINGA tillbaka NÄR du ÄR LEdig",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "What number should I text instead?",
+      "swedish": "Vilket nummer ska jag sms:a till istället?",
+      "transliteration": "VILket nummer ska jag SMS:a TILL i stället",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Please leave a voicemail if needed.",
+      "swedish": "Lämna gärna ett röstmeddelande om det behövs.",
+      "transliteration": "LÄMna GÄrna ett RÖSTmeddelande OM det behöVS",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Could we reschedule our call?",
+      "swedish": "Kan vi boka om vårt samtal?",
+      "transliteration": "Kan vi BOKa OM vårt SAm tal",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I just saw your message now.",
+      "swedish": "Jag såg ditt meddelande nyss.",
+      "transliteration": "Jag SÅg ditt MEDdelande NYSS",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Is this a good time to call?",
+      "swedish": "Är det en bra tid att ringa nu?",
+      "transliteration": "Är det en BRA tid att RINGa nu",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I can talk, I’m at work.",
+      "swedish": "Jag kan prata, jag är på jobbet.",
+      "transliteration": "Jag kan PRATA, jag ÄR på JO bbet",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "My chest hurts, I’m scared",
+      "swedish": "Mitt bröst gör ont, jag är rädd",
+      "transliteration": "Mitt BRÖST gör ONT, jag är RÄDD",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Pain spreads to my arm",
+      "swedish": "Smärtan sprider sig till min arm",
+      "transliteration": "SMÄRTAN sprider sig till min ARM",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I think I’m having a heart attack",
+      "swedish": "Jag tror att jag får hjärtinfarkt",
+      "transliteration": "Jag TROR att jag får hjärtINFARKT",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "Call 112, I feel pressure",
+      "swedish": "Ring 112, jag känner ett tryck",
+      "transliteration": "Ring 112, jag KÄNNER ett TRYCK",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I can’t stop vomiting, help",
+      "swedish": "Jag kan inte sluta kräkas, hjälp",
+      "transliteration": "Jag kan inte SLUTA KRÄKAS, HJÄLP",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I have blood in my vomit",
+      "swedish": "Jag har blod i mitt kräk",
+      "transliteration": "Jag HAR BLOD i mitt KRÄK",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T23:49:38.393483"
+    },
+    {
+      "english": "I’m bleeding from the nose a lot",
+      "swedish": "Jag blöder kraftigt från näsan",
+      "transliteration": "Jag BLÖDER KRAFTIGT från NÄSAN",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T23:49:38.393483"
     }
   ],
-  "last_updated": "2026-12-20T20:44:38.435415"
+  "last_updated": "2026-12-21T23:49:38.393483"
 }

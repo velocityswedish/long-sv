@@ -1295,7 +1295,39 @@
     {
       "category": "Shopping & Prices",
       "date": "2026-12-20"
+    },
+    {
+      "category": "Inner Peace",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Confidence",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-21"
     }
   ],
-  "last_updated": "2026-12-20T20:44:38.460242"
+  "last_updated": "2026-12-21T23:49:38.414032"
 }
