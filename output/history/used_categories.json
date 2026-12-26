@@ -1455,7 +1455,39 @@
     {
       "category": "Wisdom",
       "date": "2026-12-25"
+    },
+    {
+      "category": "Patience",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Courage",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-26"
     }
   ],
-  "last_updated": "2026-12-25T22:11:50.509752"
+  "last_updated": "2026-12-26T21:05:17.376714"
 }
