@@ -31795,7 +31795,399 @@
       "transliteration": "Vi bör STÄMma av PLATsen innan vi Åker.",
       "category": "Making Plans",
       "generated_at": "2026-12-27T21:36:29.213576"
+    },
+    {
+      "english": "Hey, you free for a sec?",
+      "swedish": "Hej, är du ledig en minut?",
+      "transliteration": "Hej, äR du LEdig en MI nut?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "I’m on my way, almost there.",
+      "swedish": "Jag är på väg, nästan framme.",
+      "transliteration": "JaG äR på VÄG, NÄ stan FRAm me.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Quick check, what time then?",
+      "swedish": "Snabb koll, vad är tiden då?",
+      "transliteration": "SNABB koll, va är TI den då?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "No worries, happens to everyone.",
+      "swedish": "Ingen fara, sånt händer alla.",
+      "transliteration": "IN en FA ra, sånt HÄn der AL la.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "I’m gonna grab a drink, brb.",
+      "swedish": "Jag tar en dricka snabbt, brb.",
+      "transliteration": "JaG tar en DRIC ka snabbt, brb.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "That’s the plan, let’s do it.",
+      "swedish": "Det är planen, kör vi.",
+      "transliteration": "Det äR pla nen, kör vi.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "I’m totally blank, what was it?",
+      "swedish": "Jag är helt tom, vad var det?",
+      "transliteration": "JaG äR HEl t tom, vaR var de t?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Help, I fell and hit my head",
+      "swedish": "Hjälp, jag föll och slog i huvudet",
+      "transliteration": "Hjälp, jag FÖLL och slog i HUVUDET",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "I have chest tightness, it won’t go away",
+      "swedish": "Jag har tryck i bröstet, det går inte över",
+      "transliteration": "Jag har TRYCK i BRÖSTet, det går inte ÖVER",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "My asthma is flaring, I can’t breathe well",
+      "swedish": "Min astma blossar upp, jag kan inte andas ordentligt",
+      "transliteration": "Min ASTMA BLÖSSAR upp, jag kan inte ANDEAS ordentligt",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "I swallowed a button battery, please call 112",
+      "swedish": "Jag har svalt ett batteri, ring 112 nu",
+      "transliteration": "Jag har SVALT ett batTERI, RING 112 nu",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "I think I broke a bone in my arm",
+      "swedish": "Jag tror att jag har brutit ett ben i armen",
+      "transliteration": "Jag TROR att jag har BRUTIT ett BEN i arMEN",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "My vision changed suddenly, help me",
+      "swedish": "Min syn har ändrats plötsligt, hjälp mig",
+      "transliteration": "Min SYN har ÄNDRATS PLÖTSLIGT, hjälp mig",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "I’m having severe back pain after a fall",
+      "swedish": "Jag har svår ryggsmärta efter ett fall",
+      "transliteration": "Jag har SVÅR RYGGsmärta efter ett FALL",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Hi, I'm here for the mingle.",
+      "swedish": "Hej, jag är här för minglet.",
+      "transliteration": "Hej, jag ÄR här för MING-let.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "What brings you to say hi today?",
+      "swedish": "Vad fick dig att säga hej idag?",
+      "transliteration": "VAD fick dig att SÄga hej IDag.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "I love your smile, how are you?",
+      "swedish": "Jag gillar ditt leende, hur mår du?",
+      "transliteration": "JAG gillar DITT leEN-de, HUR mår du?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Should I introduce myself to you?",
+      "swedish": "Ska jag presentera mig för dig?",
+      "transliteration": "Ska JAG presenTERA mig för DIG?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "You look familiar, have we met?",
+      "swedish": "Du ser bekant ut, har vi setts?",
+      "transliteration": "Du ser be-KANT ut, har VI setts?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Nice to meet you, by the way.",
+      "swedish": "Trevligt att träffas, förresten.",
+      "transliteration": "TREvligt att TRÄF-fas, för-RES-ten.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Where are you checking in from today?",
+      "swedish": "Var är du på väg ifrån idag?",
+      "transliteration": "VAR äR du på VÄG ifrån IDag?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "I’m grateful for you, always",
+      "swedish": "Jag är så tacksam för dig, alltid",
+      "transliteration": "jag är så TACKSAM för dig, ALLTID",
+      "category": "Love",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Tell me you love me again",
+      "swedish": "Säg att du älskar mig igen",
+      "transliteration": "säg att du ÄLSKAR mig igen",
+      "category": "Love",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Your smile makes everything softer",
+      "swedish": "Ditt leende gör allt mjukare",
+      "transliteration": "ditt LEENDE gör allt MJUKARE",
+      "category": "Love",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "I want to share my day",
+      "swedish": "Jag vill dela min dag med dig",
+      "transliteration": "jag vill DELA min DAG med dig",
+      "category": "Love",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Let’s talk, and stay close",
+      "swedish": "Låt oss prata, och stanna nära",
+      "transliteration": "låt OSS PRATA, och STANNA NÄRA",
+      "category": "Love",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "You make ordinary feel special",
+      "swedish": "Du gör det vanliga speciellt",
+      "transliteration": "du gör det VANLIGA SPECIELLT",
+      "category": "Love",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "I want your honest opinion",
+      "swedish": "Jag vill ha din ärliga åsikt",
+      "transliteration": "jag VILL ha din ÄRLIGA åsikt",
+      "category": "Love",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "We pick berries together after work.",
+      "swedish": "Vi plockar bär tillsammans efter jobbet.",
+      "transliteration": "Vi PLockar bär Tillsammans EFter jobBET.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "On Saturday, we have Swedish smörgåsbord.",
+      "swedish": "På lördagen dukar vi upp smörgåsbord.",
+      "transliteration": "På LÖrdaGen duKAR vi UP smörgåsBORD.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "We read folk tales on dark evenings.",
+      "swedish": "Vi läser folksagor på mörka kvällar.",
+      "transliteration": "Vi LÄser folkSAgor på MÖrka KÄllar.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "We go to the Lucia coffee table.",
+      "swedish": "Vi tar en fika vid luciatåget.",
+      "transliteration": "Vi TAR en FIKA vid lu-ci-a-TÅget.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "We practice midsummer toasts with friends.",
+      "swedish": "Vi övar midsommarens skålar med vänner.",
+      "transliteration": "Vi Övar midsommaREns SKÅlar med VÄnner.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "We decorate maypole day with ribbons.",
+      "swedish": "Vi dekorerar midsommarstången med band.",
+      "transliteration": "Vi dekoRERar midsomMARsTÅnGEN med BAND.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "At harvest, we share soup and bread.",
+      "swedish": "På skördefesten delar vi soppa och bröd.",
+      "transliteration": "På SKÖrdefesTen deLAR vi SOppa och BRÖD.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Thanks for your honest feedback, seriously.",
+      "swedish": "Tack för din ärliga feedback, på riktigt.",
+      "transliteration": "Tack för din ÄRLIGA feed-bäck, på RIK-tigt.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "I appreciate you listening without fixing.",
+      "swedish": "Jag uppskattar att du lyssnade utan att försöka fixa.",
+      "transliteration": "Jag UPPSKATtar att du LYSs-nade UT-an att FÖR-söka FIX-a.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Thank you for checking on me, gently.",
+      "swedish": "Tack för att du checkade in på mig, vänligt.",
+      "transliteration": "Tack för att du CHECKA-de in på MIG, VÄNLIGT.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "I’m grateful for your steady kindness.",
+      "swedish": "Jag är tacksam för din stadiga vänlighet.",
+      "transliteration": "Jag är TACK-sam för din STA-di-ga VÄN-lig-het.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "You made it easier to breathe.",
+      "swedish": "Du gjorde det lättare att andas.",
+      "transliteration": "Du GJOR-de det LÄT-tare att AN-das.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Thanks for remembering what matters to me.",
+      "swedish": "Tack för att du kommer ihåg vad som betyder något för mig.",
+      "transliteration": "Tack för att du KOM-mer i-HÅG vad som BETYD-er nåt för mig.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "I’m thankful you showed up as yourself.",
+      "swedish": "Jag är tacksam för att du var dig själv hela vägen.",
+      "transliteration": "Jag är TACK-sam för att du VAR dig SJÄLV hela VÄ-gen.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Give me the intended effect.",
+      "swedish": "Berätta vilken effekt det är tänkt att ha.",
+      "transliteration": "Berätta VILken EFFEKT det är TÄNKT att HA",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "What should we change because of this?",
+      "swedish": "Vad ska vi ändra tack vare det här?",
+      "transliteration": "VA ska vi ÄNDra TACK var det HÄR",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Is this meant to help us decide faster?",
+      "swedish": "Är det meningen att det hjälper oss att fatta beslut snabbare?",
+      "transliteration": "Är det MENinGEN att det HJälper oss att FATta BESLUT SNABbare",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "What is the real objective here?",
+      "swedish": "Vad är det verkliga målet med det här?",
+      "transliteration": "VA är det VERkliga MÅlet med det HÄR",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "I need the purpose, not the details.",
+      "swedish": "Jag behöver syftet, inte alla detaljer.",
+      "transliteration": "JAG behöVER SYftet, INTE alla DEtaljer",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Can you connect it to the big picture?",
+      "swedish": "Kan du koppla det till helheten?",
+      "transliteration": "Kan du KOPpla det till HELheten",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "What outcome would prove it worked?",
+      "swedish": "Vilket resultat skulle visa att det fungerade?",
+      "transliteration": "VILket RESultat skulle VISA att det FUNGerade",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Change the question, get new ideas.",
+      "swedish": "Byt frågan, få nya idéer.",
+      "transliteration": "Byt FRÅgan, få NYa iDEer.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Rewrite it for a stranger.",
+      "swedish": "Skriv om det för en främling.",
+      "transliteration": "Skriv OM det för en FRAmling.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Steal a metaphor, not the facts.",
+      "swedish": "Stjäl en metafor, inte fakta.",
+      "transliteration": "STJÄL en meTAfor, INTE FAKta.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Let your constraints tell you the path.",
+      "swedish": "Låt dina begränsningar visa vägen.",
+      "transliteration": "LÅT DIna beGRÄNSningar viSA VÄgen.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Pick one color and overdo it.",
+      "swedish": "Välj en färg, och överdriv den.",
+      "transliteration": "VÄLJ en FÄrg, och ÖVERdriv den.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "Describe it in five senses.",
+      "swedish": "Beskriv det med fem sinnen.",
+      "transliteration": "beSKRIV det med FEM SInnen.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T01:17:02.531428"
+    },
+    {
+      "english": "What would a child do here?",
+      "swedish": "Vad skulle ett barn göra här?",
+      "transliteration": "VAD skulLE ett BARN göra HÄR?",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T01:17:02.531428"
     }
   ],
-  "last_updated": "2026-12-27T21:36:29.213576"
+  "last_updated": "2026-12-29T01:17:02.531428"
 }
