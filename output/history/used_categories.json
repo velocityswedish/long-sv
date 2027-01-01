@@ -1647,7 +1647,39 @@
     {
       "category": "Friendship",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Growth",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Courage",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T22:51:46.384907"
+  "last_updated": "2027-01-01T22:53:40.521222"
 }
